@@ -1,0 +1,17 @@
+# Web app
+streamlit>=1.40
+
+# Market data (Yahoo Finance) - 0.2.48+ needed for the multi_level_index argument
+yfinance>=0.2.48
+
+# Data and math
+pandas>=2.0
+numpy>=1.26
+scipy>=1.11          # SLSQP optimizer for min-volatility / max-Sharpe / efficient frontier
+
+# Charts
+matplotlib>=3.8
+seaborn>=0.13        # correlation heatmap
+
+# HTTP requests (SEC EDGAR helper in edgar.py)
+requests>=2.31
